@@ -1,0 +1,16 @@
+# The rooms of Fountain of Love: one entry per project site of the organisation.
+# A room is a repository of fountain-of-love, drawn by the same sjabloon, served at https://fountain-of-love.github.io/<repo>/
+# (GitHub Pages switched on in that repository) and loading the sjabloon from /sjabloon/ on this site.
+#
+# A repository is listed only after it passes the sjabloon check, run from the central sjabloon on a clone of the room:
+#   node scripts/controle.mjs <clone of the room>
+# `nagekeken` records the date it last passed. After editing this file, run `node scripts/rooms.mjs` here to redraw
+# the tiles on paginas/rooms.md; `node scripts/rooms.mjs --check` fails if the page and this file disagree.
+
+rooms:
+  - naam: Universal Pattern Atlas
+    adres: https://fountain-of-love.github.io/universal-pattern-atlas/
+    repository: fountain-of-love/universal-pattern-atlas
+    omschrijving: An open atlas of the patterns that recur across reality, the principles of flourishing and thirteen universal laws, written to be explored with an AI.
+    icoon: spiraal
+    nagekeken: 2026-12-30
