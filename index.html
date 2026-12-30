@@ -11,6 +11,14 @@
 <meta property="og:url" content="https://fountain-of-love.github.io/">
 <link rel="icon" href="beeld/love.png">
 <script>
+  /* The earlier landing page showed its variants as ?variant=…; those now live in rooms of their own. Send old links on. */
+  {
+    const rooms = { you: 'entrepreneurs', flowlogic: 'flowlogic', flowlogic2: 'flowlogic', flowlogic3: 'flowlogic' };
+    const variant = new URLSearchParams(location.search).get('variant');
+    if (Object.hasOwn(rooms, variant)) location.replace(`/${rooms[variant]}/`);
+  }
+</script>
+<script>
   /* The sjabloon draws this site. While developing it comes from a local copy on port 8772; once published, from this
      organisation's own copy in sjabloon/, kept in step with the central sjabloon by its scripts/sync.mjs. Every room
      (project site) of the organisation loads the same copy from /sjabloon/, the same origin. */
