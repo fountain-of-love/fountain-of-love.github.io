@@ -1,0 +1,42 @@
+# Who this site is. Together with paginas/ and site-registry.yml this is all the hub owns; the rest comes from the sjabloon.
+# The keys are the sjabloon's (Dutch); the values are Fountain of Love's. What does not exist yet stays null.
+
+naam: Fountain of Love
+initiaal: F
+beeldmerk: hart
+logo: beeld/love.png       # the logo comes before the icon and the initial
+status: null
+merkzin: Love as source. Growth as process. Technology as vessel.
+omschrijving: Love becomes architecture. Fountain of Love turns love from a private feeling into public design, so no one has to walk alone; this hub opens onto a room for each of its projects.
+adres: https://fountain-of-love.github.io/
+taal: en                   # Dutch and French follow later as their own sites; their text waits in content/
+
+# Petrol, deep ink and warm gold, from the earlier landing page.
+kleuren:
+  kleur: '#0f5456'
+  blauw: '#122a33'
+  accent: '#c9a24a'
+
+contact: null              # null = no contact address yet
+privacyverklaring: null    # null = we collect no data
+broncode: https://github.com/fountain-of-love/fountain-of-love.github.io
+licentie: null
+
+# The pages in order, each a file in paginas/. The first is the front door, reached through the logo.
+# The menu holds four doors (menu: true): love, the field, the rooms and the invitation.
+# Their identity is written down in docs/signature.md.
+paginas:
+  - welcome
+  - love
+  - field
+  - rooms
+  - invitation
+
+voet:
+  zin: You’re already built for Love.
+  kolommen:
+    - titel: Open
+      links:
+        - [The site as text, llms.txt]
+        - [The rooms, site-registry.yml]
+        - [Source code, broncode]

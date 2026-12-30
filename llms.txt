@@ -1,0 +1,23 @@
+# Fountain of Love
+
+> Love becomes architecture: Fountain of Love turns love from a private feeling into public design, so no one has to walk alone. Heart-centred, and structurally serious. Love as source. Growth as process. Technology as vessel. This site is the hub of the organisation: it holds its stance and opens onto its rooms, the project sites.
+
+The source is https://github.com/fountain-of-love/fountain-of-love.github.io. Every page is plain Markdown; reading the files directly misses nothing.
+
+## Pages
+
+- [Welcome](paginas/welcome.md): the signature in short; why now, the vision on four scales, where heart, structure and technology meet, and what we are rooted in.
+- [Love](paginas/love.md): the source; what we mean by love, a personal note, and the way from surviving to living.
+- [The field](paginas/field.md): love as architecture; how the field works, what we offer, the eight operating principles, what we do not promise, and governance.
+- [Rooms](paginas/rooms.md): the project sites of Fountain of Love, one tile per room.
+- [Step closer](paginas/invitation.md): the invitation. Observe first, join when ready, leave cleanly if not aligned.
+
+## Rooms
+
+The list of rooms is [site-registry.yml](site-registry.yml): name, address, repository and a one-line description for each. Every room is a sjabloon site of its own with its own llms.txt at its address.
+
+## About the site
+
+- [site.yml](site.yml): name, colours and the order of the pages.
+- [docs/signature.md](docs/signature.md): the identity, signature, emotional design and behaviour of Fountain of Love, with the variants, the hero, sources and open questions.
+- [README.md](README.md): how the hub is built, how a room is added and how the sjabloon is kept in step.
