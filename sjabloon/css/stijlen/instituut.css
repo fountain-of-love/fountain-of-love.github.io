@@ -1,0 +1,47 @@
+/* Stijlvoorstel Instituut: strak en betrouwbaar, zoals een goede overheids- of denktanksite.
+   Een laag bovenop css/site.css, actief wanneer js/kern/stijl-start.js deze stijl kiest.
+   Wat verandert: een serif voor titels, vlakke kleuren in plaats van de kleurovergang, rechte hoeken, haarlijnen,
+   en één kleur voor actie (een diepere tint van de huiskleur). Het accent blijft enkel een klein teken.
+   Wat blijft: de opbouw, de iconen, de spiraal en Inter voor lopende tekst. */
+/* Elke regel begint met html[data-stijl=…]: zo geldt ze alleen in deze stijl, en wint ze van site.css.
+   De tokens staan op body en vertrekken van de huiskleuren (--huis-*, uit site.yml): zo past de stijl bij elke site. */
+html[data-stijl=instituut] body{
+  --kleur:color-mix(in srgb,var(--huis-kleur,#1f5a52),#000 22%);--blauw:color-mix(in srgb,var(--huis-blauw,#2D85C3),#000 20%);
+  --blend:linear-gradient(var(--kleur),var(--kleur));
+  --bg:#fbfaf7;--zacht:#f0efe9;--kaart:#fff;--lijn:#d8d5cb;
+  --ink:#16201e;--mute:#4f5b58;
+  --kleur-tekst:var(--kleur);
+  --titel-letter:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --r:0.25rem;--r-m:0.25rem;--r-s:0.1875rem;--r-l:0.25rem;--r-pil:0.25rem}
+/* Titels: een serif met gewicht, rustig gespatieerd. */
+html[data-stijl=instituut] :is(h1,h2,h3){font-weight:600;letter-spacing:-.012em}
+html[data-stijl=instituut] h1{font-weight:600;line-height:1.06}
+html[data-stijl=instituut] .aanhef h2{font-weight:600}
+/* Kleine labels en links blijven in Inter: een serif op 12 pixels leest niet. */
+html[data-stijl=instituut] :is(.boven,.doorgang a,.badge,.chip,.principe .pnr,.vorm b,.kamers b){font-family:Inter,system-ui,sans-serif}
+html[data-stijl=instituut] .boven{letter-spacing:.12em;font-weight:600;color:var(--kleur-tekst)}
+html[data-stijl=instituut] .boven::before{border-radius:0;width:1.25rem;height:2px}
+html[data-stijl=instituut] :is(.hero,.donker) .boven{color:rgb(255 255 255/.85)}
+/* Kop: wit, met een vaste lijn; het actieve menu-item draagt een lijn in de huiskleur. */
+html[data-stijl=instituut] .top{background:#fff;backdrop-filter:none;border-bottom-color:var(--lijn)}
+html[data-stijl=instituut] .logo{font-family:var(--titel-letter);font-weight:600;font-size:1.1875rem}
+html[data-stijl=instituut] .top .badge{background:transparent;color:var(--mute);border-color:var(--lijn)}
+/* Knoppen: rechthoekig; de hoofdknop in diepgroen met witte letters, de tweede een rand. */
+html[data-stijl=instituut] .btn{border-width:1px;border-color:currentColor;letter-spacing:.01em}
+html[data-stijl=instituut] .btn.vol{background:var(--kleur);border-color:var(--kleur);color:#fff;box-shadow:none}
+html[data-stijl=instituut] .btn.vol:hover{background:color-mix(in srgb,var(--kleur),#000 18%);border-color:color-mix(in srgb,var(--kleur),#000 18%);box-shadow:none}
+html[data-stijl=instituut] :is(.hero,.donker) .btn.vol{background:#fff;border-color:#fff;color:var(--kleur)}
+html[data-stijl=instituut] :is(.hero,.donker) .btn.vol:hover{background:#eef2f0;border-color:#eef2f0}
+/* Hero: een vlak in de huiskleur, met een fijne lijn onderaan in het accent. Geen spiraal op de achtergrond. */
+html[data-stijl=instituut] .hero{border-bottom:3px solid var(--accent)}
+html[data-stijl=instituut] .spiraal-bg{display:none}
+/* Het onthaal opent licht, met een lijn eronder, zoals de titelpagina van een rapport. */
+html[data-stijl=instituut] .onthaalhero{border-bottom:1px solid var(--lijn)}
+html[data-stijl=instituut] .onthaalhero h1{font-size:clamp(2.5rem,5.4vw,4.25rem);max-width:15ch}
+html[data-stijl=instituut] .eenmens circle{stroke:var(--kleur)}
+/* Kaarten: een haarlijn en rechte hoeken, geen schaduw. */
+html[data-stijl=instituut] :is(.vorm,.leerkaart,.portaal,.bordkaart,.onderzoek){box-shadow:none}
+html[data-stijl=instituut] .vorm{border-width:1px}
+/* Slot en voet: dezelfde huiskleur, vlak. */
+html[data-stijl=instituut] .donker{background:color-mix(in srgb,var(--kleur),#000 25%)}
+html[data-stijl=instituut] footer{background:color-mix(in srgb,var(--kleur),#000 45%)}

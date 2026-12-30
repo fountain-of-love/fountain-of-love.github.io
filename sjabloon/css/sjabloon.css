@@ -1,0 +1,6 @@
+/* Het sjabloon in één stylesheet: <link rel="stylesheet" href="…/css/sjabloon.css"> in de kop van een site.
+   De lettertypes, de basis en de stijlvoorstellen; welke stijl geldt, kiest js/kern/stijl-start.js. */
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap");
+@import url("site.css");
+@import url("stijlen/instituut.css");
+@import url("stijlen/campagne.css");

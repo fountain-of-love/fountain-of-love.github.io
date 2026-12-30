@@ -1,0 +1,57 @@
+/* Stijlvoorstel Campagne: krachtig en direct, meer campagne dan rapport.
+   Een laag bovenop css/site.css, actief wanneer js/kern/stijl-start.js deze stijl kiest.
+   Wat verandert: grote, vette titels (Archivo), meer contrast, een levendige versie van het accent voor actie en een
+   foto achter elke hero. Wat blijft: de opbouw, de iconen, Inter voor lopende tekst en de eerlijke labels. */
+/* Elke regel begint met html[data-stijl=…]: zo geldt ze alleen in deze stijl, en wint ze van site.css.
+   De tokens staan op body en vertrekken van de huiskleuren (--huis-*, uit site.yml): zo past de stijl bij elke site. */
+html[data-stijl=campagne] body{
+  --kleur:color-mix(in srgb,var(--huis-kleur,#1f5a52),#000 15%);--blauw:var(--huis-blauw,#2D85C3);
+  --accent:color-mix(in srgb,var(--huis-accent,#e07a4a),#ff5a00 45%);
+  --blend:linear-gradient(125deg,color-mix(in srgb,var(--kleur),#000 35%),color-mix(in srgb,var(--blauw),#000 55%));
+  --bg:#ffffff;--zacht:#f2f4f3;--kaart:#fff;--lijn:#d7dcda;
+  --ink:#0b1312;--mute:#46524f;
+  --accent-tekst:color-mix(in srgb,var(--accent),#000 25%);
+  --titel-letter:Archivo,"Arial Narrow",Inter,sans-serif;
+  --r:0.5rem;--r-m:0.5rem;--r-s:0.375rem;--r-l:0.75rem;--r-pil:0.375rem;
+  --foto:var(--huis-foto,none)}
+/* Titels: zwaar en strak, de hoofdtitel in kapitalen. */
+html[data-stijl=campagne] :is(h1,h2,h3){font-weight:800;letter-spacing:-.02em}
+html[data-stijl=campagne] h1{font-weight:900;text-transform:uppercase;line-height:.96;letter-spacing:-.015em;word-spacing:.08em}
+html[data-stijl=campagne] .aanhef h2{font-size:clamp(2rem,4.2vw,3.25rem);font-weight:900;line-height:1}
+/* Bovenschrift: een label in een vlak in het accent, zoals op een affiche. */
+html[data-stijl=campagne] .boven{display:inline-flex;background:var(--accent);color:#fff;padding:.3rem .6rem;letter-spacing:.14em;font-weight:800}
+html[data-stijl=campagne] .boven::before{display:none}
+html[data-stijl=campagne] :is(.hero,.donker,.onthaalhero) .boven{color:#fff}
+/* Kop: donker, met witte letters; de pijlers in kapitalen. */
+html[data-stijl=campagne] .top{background:#0b1312;color:#fff;backdrop-filter:none;border-bottom:0;
+  --mute:rgb(255 255 255/.72);--zacht:rgb(255 255 255/.1);--kleur-tekst:#fff;--lijn:rgb(255 255 255/.2)}
+html[data-stijl=campagne] .logo{font-weight:800;text-transform:uppercase;letter-spacing:.02em;font-size:1rem}
+html[data-stijl=campagne] nav[aria-label=Hoofdmenu] a{text-transform:uppercase;letter-spacing:.06em;font-size:.8125rem;font-weight:700}
+html[data-stijl=campagne] nav[aria-label=Hoofdmenu] a[aria-current]{box-shadow:inset 0 -3px 0 var(--accent);color:#fff}
+html[data-stijl=campagne] .top .badge{background:var(--accent);border-color:var(--accent);color:#fff}
+html[data-stijl=campagne] .oog{background:transparent;color:#fff;border-color:rgb(255 255 255/.3)}
+/* Knoppen: rechthoekig, in kapitalen, de hoofdknop vol in het accent. */
+html[data-stijl=campagne] .btn{text-transform:uppercase;letter-spacing:.06em;font-weight:800;font-size:.875rem;border-width:2px;border-color:currentColor}
+html[data-stijl=campagne] .btn.vol{color:#fff}
+html[data-stijl=campagne] .btn.vol:hover{background:color-mix(in srgb,var(--accent),#000 12%);border-color:color-mix(in srgb,var(--accent),#000 12%)}
+/* Hero: een foto onder een donkere sluier, zodat de tekst altijd leesbaar blijft. */
+html[data-stijl=campagne] :is(.hero,.onthaalhero){
+  background:linear-gradient(100deg,rgb(8 24 22/.94) 0%,rgb(8 24 22/.82) 45%,rgb(8 30 44/.55) 100%),var(--foto) center/cover;color:#fff}
+html[data-stijl=campagne] .spiraal-bg{display:none}
+html[data-stijl=campagne] .hero h1{font-size:clamp(2.5rem,5.6vw,4.5rem)}
+/* Het onthaal opent donker, met de foto: de eerste indruk is die van een campagne. */
+html[data-stijl=campagne] .onthaalhero{--mute:rgb(255 255 255/.8);--kleur-tekst:#fff}
+html[data-stijl=campagne] .onthaalhero h1{font-size:clamp(2.75rem,6.6vw,5.5rem);max-width:14ch}
+html[data-stijl=campagne] .onthaalhero .btn:not(.vol){color:#fff}
+html[data-stijl=campagne] .eenmens circle{stroke:#fff}
+html[data-stijl=campagne] .eenmens .stip{fill:var(--accent)}
+/* Subnavigatie: de actieve sectie krijgt een lijn in het accent. */
+html[data-stijl=campagne] .sub a.hier{color:var(--ink);box-shadow:inset 0 -3px 0 var(--accent)}
+html[data-stijl=campagne] :is(.pijnslot,.citaat,.aivoorbeeld,.motto){border-left-width:.375rem}
+/* Slot en voet: bijna zwart, met het accent als enige kleur. */
+html[data-stijl=campagne] .donker{background:#0b1312}
+html[data-stijl=campagne] footer{background:#060b0a}
+html[data-stijl=campagne] .leerkaart .ic{color:var(--accent)}
+/* Smal scherm: het menu staat in vier kolommen; kapitalen passen daar niet, dus gewone letters. */
+@container pagina (max-width:40rem){html[data-stijl=campagne] nav[aria-label=Hoofdmenu] a{text-transform:none;letter-spacing:0;font-size:.75rem}
+html[data-stijl=campagne] .logo{font-size:.875rem}}
