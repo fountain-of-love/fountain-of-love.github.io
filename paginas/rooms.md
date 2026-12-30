@@ -24,6 +24,16 @@ Each project of Fountain of Love is a room of its own: its own repository, its o
 
 An open atlas of the patterns that recur across reality, the principles of flourishing and thirteen universal laws, written to be explored with an AI.
 
+<!-- icoon=mensen meer="Enter the room" -->
+### [Entrepreneurs](https://fountain-of-love.github.io/entrepreneurs/)
+
+Conscious relational entrepreneurship. Back-office, network and library for people who want to grow without losing themselves, in exchange for contribution, transparency and self-care.
+
+<!-- icoon=chip meer="Enter the room" -->
+### [FlowLogic](https://fountain-of-love.github.io/flowlogic/)
+
+IT just works. Design, connect and automate business processes in one controllable environment, with AI only where it helps. In Dutch.
+
 <!-- End of the generated tiles (site-registry.yml). -->
 
 <!-- #rooms-how .stappen kort="A new room" -->

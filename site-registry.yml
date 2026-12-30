@@ -14,3 +14,17 @@ rooms:
     omschrijving: An open atlas of the patterns that recur across reality, the principles of flourishing and thirteen universal laws, written to be explored with an AI.
     icoon: spiraal
     nagekeken: 2026-12-30
+
+  - naam: Entrepreneurs
+    adres: https://fountain-of-love.github.io/entrepreneurs/
+    repository: fountain-of-love/entrepreneurs
+    omschrijving: Conscious relational entrepreneurship. Back-office, network and library for people who want to grow without losing themselves, in exchange for contribution, transparency and self-care.
+    icoon: mensen
+    nagekeken: 2026-12-31
+
+  - naam: FlowLogic
+    adres: https://fountain-of-love.github.io/flowlogic/
+    repository: fountain-of-love/flowlogic
+    omschrijving: IT just works. Design, connect and automate business processes in one controllable environment, with AI only where it helps. In Dutch.
+    icoon: chip
+    nagekeken: 2026-12-31
