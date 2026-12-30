@@ -18,6 +18,7 @@ sjabloon/           this organisation's copy of the sjabloon; never edit it here
 docs/signature.md   identity, signature, emotional design and behaviour: the source for how the site looks, sounds and acts
 content/            the earlier landing page's text in English, Dutch and French, kept as the source for later languages
 scripts/rooms.mjs   draws the room tiles from site-registry.yml
+fontein.js          the fountain in the front door: this site's own hero image, drawn over the sjabloon's
 ```
 
 ## Pages
